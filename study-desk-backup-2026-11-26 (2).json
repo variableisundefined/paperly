@@ -1,0 +1,122 @@
+{
+  "tasks": [
+    {
+      "id": "1795610862967",
+      "name": "Python",
+      "section": "Hobbies",
+      "subject": "ICPDS",
+      "priority": "Low",
+      "due": "",
+      "done": false
+    },
+    {
+      "id": "1795612653558",
+      "name": "Electronic circuit and coding",
+      "section": "Hobbies",
+      "subject": "BEE",
+      "priority": "Medium",
+      "due": "",
+      "done": false
+    },
+    {
+      "id": "1795634243002",
+      "name": "2 Practicals",
+      "section": "Completions",
+      "subject": "Physics",
+      "priority": "Medium",
+      "due": "",
+      "done": false
+    },
+    {
+      "id": "1795634253822",
+      "name": "Practical",
+      "section": "Completions",
+      "subject": "ICPDS",
+      "priority": "Medium",
+      "due": "",
+      "done": false
+    },
+    {
+      "id": "1795634994995",
+      "name": "2 problems - seat belt & stare case lighting",
+      "section": "Daily",
+      "subject": "BEE",
+      "priority": "High",
+      "due": "",
+      "done": false
+    },
+    {
+      "id": "1795635030999",
+      "name": "Revise that theorem",
+      "section": "Daily",
+      "subject": "Physics",
+      "priority": "Medium",
+      "due": "",
+      "note": "",
+      "done": false
+    },
+    {
+      "id": "1795635343433",
+      "name": "Homogeneous que doubt clearing",
+      "section": "Daily",
+      "subject": "Calculus",
+      "priority": "High",
+      "due": "",
+      "done": false
+    },
+    {
+      "id": "1795635389068",
+      "name": "Eulers theorem - understand - learn - solve",
+      "section": "Daily",
+      "subject": "Calculus",
+      "priority": "High",
+      "due": "",
+      "done": false
+    },
+    {
+      "id": "1795635490419",
+      "name": "✅",
+      "section": "Daily",
+      "subject": "Discrete Mathematics",
+      "priority": "Low",
+      "due": "",
+      "done": true
+    },
+    {
+      "id": "1795635599605",
+      "name": "Write what sent on group",
+      "section": "Completions",
+      "subject": "Japanese",
+      "priority": "Medium",
+      "due": "",
+      "done": false
+    },
+    {
+      "id": "1795635638783",
+      "name": "Do all th the questions on recursion",
+      "section": "Daily",
+      "subject": "ICPDS",
+      "priority": "Low",
+      "due": "",
+      "note": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate",
+      "done": false
+    },
+    {
+      "id": "1795637197088",
+      "name": "Tutorial 4",
+      "section": "Completions",
+      "subject": "Discrete Mathematics",
+      "priority": "Medium",
+      "due": "",
+      "done": false
+    }
+  ],
+  "subjects": [
+    "Physics",
+    "Calculus",
+    "Discrete Mathematics",
+    "Japanese",
+    "ICPDS",
+    "BEE"
+  ]
+}
