@@ -2163,6 +2163,7 @@
       }
       function showAuth(message = "", kind = "") {
         $("appRoot").hidden = true;
+        $("fab").hidden = true;
         $("authScreen").hidden = false;
         setAuthView("form");
         setAuthBusy(false);
@@ -2171,6 +2172,7 @@
       }
       function showAuthLoading(text) {
         $("appRoot").hidden = true;
+        $("fab").hidden = true;
         $("authScreen").hidden = false;
         setAuthView("loading");
         $("authLoadingText").textContent = text || "Loading…";
@@ -2178,6 +2180,7 @@
       }
       function showLoadError(message) {
         $("appRoot").hidden = true;
+        $("fab").hidden = true;
         $("authScreen").hidden = false;
         setAuthView("error");
         $("authTitle").textContent = "Can't load your desk";
