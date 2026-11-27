@@ -1951,7 +1951,7 @@
         if (isAuthError(err))
           return "Your session expired. Please sign in again.";
         if (/row-level security|permission denied|42501/i.test(msg + code))
-          return "You don't have permission to do that.";
+          return "Database permissions aren't set up. Run fix-supabase-permissions.sql in the Supabase SQL Editor, then click Try again.";
         if (/duplicate key|23505/i.test(msg + code))
           return "That item already exists.";
         if (/violates check constraint|23514/i.test(msg + code))
@@ -2185,7 +2185,7 @@
         setAuthView("error");
         $("authTitle").textContent = "Can't load your desk";
         $("authSub").textContent =
-          "Your data is safe in the cloud. Check your connection and try again.";
+          "Couldn't read your account data. Check the Supabase connection and permissions, then try again.";
         setAuthMessage(message, "error");
       }
       function showApp() {
