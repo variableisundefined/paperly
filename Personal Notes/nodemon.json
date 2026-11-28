@@ -1,0 +1,7 @@
+{
+  "watch": ["."],
+  "ext": "py",
+  "ignore": ["tempCodeRunnerFile.py", "__pycache__"],
+  "delay": 1000,
+  "exec": "cls && python run.py"
+}
